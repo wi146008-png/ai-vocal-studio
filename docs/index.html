@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Vocal Studio — 我的 AI 原創音樂作品集</title>
+  <meta name="description" content="由 Gemini Multi-Agent 企劃作詞、Suno API 編曲、Seed-VC 個人歌聲演唱並自動發布的作品展示網站。" />
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+</head>
+<body data-page="index">
+  <header id="site-header" class="site-header"></header>
+
+  <main class="page-main">
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">Gemini Multi-Agent · Suno API · Seed-VC Zero-Shot</span>
+        <h1 class="hero-title">
+          AI 協作詞曲，<span class="gradient-text">用我自己的歌聲</span>唱出每一首原創
+        </h1>
+        <p class="hero-subtitle">
+          從靈感企劃、結構化作詞、Suno 編曲、Demucs 人聲分離與 Seed-VC 零樣本音色轉換，到自動化上線發布——全程由 AI Agent 分工完成。
+        </p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#catalog">探索音樂作品</a>
+          <a class="btn-secondary" href="about.html">查看自動化架構與規則</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalog" class="container">
+      <div class="filter-bar">
+        <div>
+          <h2 style="margin:0;font-size:1.45rem;">已發布單曲</h2>
+        </div>
+        <div id="genre-filters" class="filter-pills" aria-label="曲風篩選"></div>
+      </div>
+
+      <div id="track-grid" class="card-grid"></div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+  <script type="module" src="assets/js/layout.js"></script>
+  <script type="module" src="assets/js/catalog.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>創作流程與多 Agent 架構 — AI Vocal Studio</title>
+  <meta name="description" content="了解本專案如何透過 Gemini API 多角色分工、gcui-art/suno-api、Demucs 與 Seed-VC 自動產出個人歌聲作品並規範化擴充網站。" />
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+</head>
+<body data-page="about">
+  <header id="site-header" class="site-header"></header>
+
+  <main class="page-main">
+    <section class="hero-compact">
+      <div class="container">
+        <span class="eyebrow">Architecture &amp; Agent Rules</span>
+        <h1 class="hero-title">可重複擴充的 <span class="gradient-text">AI 音樂自動化系統</span></h1>
+        <p class="hero-subtitle">
+          不同於一次性的 Vibe Coding，本網站由 <code class="code-inline">AGENTS.md</code> 與設計系統規範驅動：任何新頁面與新單曲都遵循相同的資料契約與共用外殼。
+        </p>
+      </div>
+    </section>
+
+    <section class="container" style="display:grid;gap:1.5rem;">
+      <div class="card-grid">
+        <article class="glass-panel">
+          <span class="badge badge-accent">Role 1 &amp; 2</span>
+          <h3>Producer &amp; Lyricist (Gemini)</h3>
+          <p style="color:var(--text-secondary);">使用 <code class="code-inline">google-genai</code>（<code class="code-inline">gemini-4-hydrogen</code>）與 Structured JSON Output，依你的音域設定產出企劃、曲風標籤與結構化歌詞。</p>
+        </article>
+
+        <article class="glass-panel">
+          <span class="badge badge-accent">Role 3</span>
+          <h3>Suno Engineer (suno-api)</h3>
+          <p style="color:var(--text-secondary);">呼叫本地 Docker 的 <code class="code-inline">gcui-art/suno-api</code>，透過 <code class="code-inline">/api/custom_generate</code> 與非同步輪詢自動下載高音質 <code class="code-inline">.mp3</code>。</p>
+        </article>
+
+        <article class="glass-panel">
+          <span class="badge badge-accent">Role 4</span>
+          <h3>Vocal Engineer (Seed-VC)</h3>
+          <p style="color:var(--text-secondary);">以 <code class="code-inline">Demucs</code> 分離伴奏與純人聲，再透過 <code class="code-inline">Seed-VC</code>（只需 10 秒個人乾聲）轉換音色，最後用 <code class="code-inline">FFmpeg</code> 混音至 -14 LUFS。</p>
+        </article>
+      </div>
+
+      <div class="glass-panel">
+        <h2 style="margin-top:0;">如何讓 AI 依照同一套規則快速新增頁面？</h2>
+        <p style="color:var(--text-secondary);">
+          所有 AI Agent（含 Claude Code、Antigravity、Cursor）在開發本專案前皆會讀取根目錄的 <code class="code-inline">AGENTS.md</code> 與 <code class="code-inline">CLAUDE.md</code>：
+        </p>
+        <ul style="color:var(--text-secondary);line-height:1.9;">
+          <li>新增頁面一律執行 <code class="code-inline">python3 scripts/new_page.py --slug ... --title ...</code>，從 <code class="code-inline">templates/page.template.html</code> 產生並自動註冊至 <code class="code-inline">docs/data/pages.json</code>。</li>
+          <li>色彩與版型強制引用 <code class="code-inline">tokens.css</code> 與 <code class="code-inline">components.css</code>，導覽列與底部播放器由 <code class="code-inline">layout.js</code> 全域注入。</li>
+          <li>發布前執行 <code class="code-inline">python3 scripts/validate_site.py</code> 驗證 JSON 契約與所有音檔/封面路徑。</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+  <script type="module" src="assets/js/layout.js"></script>
+</body>
+</html>

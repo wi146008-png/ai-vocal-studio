@@ -1,0 +1,36 @@
+[
+  {
+    "id": "track-001",
+    "slug": "neon-rain-taipei",
+    "title": "霓虹雨夜 Taipei",
+    "subtitle": "City Pop · AI Vocal (Seed-VC Zero-Shot)",
+    "genre": "City Pop",
+    "mood": "Nostalgic",
+    "bpm": 108,
+    "duration": "00:18",
+    "created_at": "2026-12-18",
+    "audio_url": "assets/audio/neon-rain-taipei.wav",
+    "cover_url": "assets/covers/neon-rain-taipei.svg",
+    "voice_model": "Seed-VC (10s Zero-Shot)",
+    "suno_tags": "city pop, synthwave, warm male baritone vocal, electric piano, 108 bpm",
+    "story": "由 Gemini Producer Agent 企劃、Lyricist Agent 撰寫台北雨夜都市抒情詞，經 Suno 生成編曲並以 Demucs 拆軌後透過 Seed-VC 轉換為個人歌聲。",
+    "lyrics": "[Verse 1]\n便利商店的燈光落在濕透的街角\n耳機裡的節奏和雨滴一起跳動\n捷運最後一班車剛剛好開走\n我們把未說完的話留在霓虹裡頭\n\n[Chorus]\n在這座不眠的城市慢慢唱著\n用我自己的聲音寫下今晚的顏色\n就算明天陽光會把夜色帶走\n這段旋律還會在耳邊輕輕停留"
+  },
+  {
+    "id": "track-002",
+    "slug": "midnight-code-lofi",
+    "title": "凌晨兩點的 Commit",
+    "subtitle": "Lo-Fi Indie · AI Vocal (Seed-VC Zero-Shot)",
+    "genre": "Lo-Fi Indie",
+    "mood": "Chill",
+    "bpm": 86,
+    "duration": "00:18",
+    "created_at": "2026-12-18",
+    "audio_url": "assets/audio/midnight-code-lofi.wav",
+    "cover_url": "assets/covers/midnight-code-lofi.svg",
+    "voice_model": "Seed-VC (10s Zero-Shot)",
+    "suno_tags": "lofi indie pop, acoustic guitar, warm male vocal, vinyl crackle, 86 bpm",
+    "story": "專為深夜寫程式與創作時刻打造的 Lo-Fi 作品，結合木吉他與輕柔人聲，展示自動化 Pipeline 從文字靈感到網站上線的完整閉環。",
+    "lyrics": "[Verse 1]\n螢幕微光映著還沒喝完的熱美式\n終端機一行行跑過測試的文字\n窗外風聲很輕 像在替我打拍子\n把今天所有的靈感都存進這個故事\n\n[Chorus]\nPush 到遠端的那一瞬間\n旋律也跟著在網頁上線\n不需要華麗舞台或聚光燈的焦點\n只要我的歌聲能陪你過完這一夜"
+  }
+]

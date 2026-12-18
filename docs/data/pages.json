@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "index",
+    "href": "index.html",
+    "nav_label": "作品集",
+    "title": "AI Vocal Studio — 我的 AI 原創音樂作品集",
+    "show_in_nav": true
+  },
+  {
+    "slug": "about",
+    "href": "about.html",
+    "nav_label": "創作流程與架構",
+    "title": "創作流程與多 Agent 架構 — AI Vocal Studio",
+    "show_in_nav": true
+  }
+]
