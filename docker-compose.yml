@@ -1,14 +1,13 @@
 services:
   suno-api:
-    image: gcuiart/suno-api:latest
-    # Or build directly from GitHub:
-    # build: https://github.com/gcui-art/suno-api.git
+    build: ./external/suno-api
     container_name: suno-api
     ports:
       - "3000:3000"
+    env_file:
+      - path: .env
+        format: raw
     environment:
-      - SUNO_COOKIE=${SUNO_COOKIE}
-      - TWOCAPTCHA_KEY=${TWOCAPTCHA_KEY:-}
       - BROWSER=chromium
       - BROWSER_GHOST_CURSOR=false
       - BROWSER_LOCALE=en

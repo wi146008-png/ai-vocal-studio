@@ -117,9 +117,16 @@ All tracks live in `docs/data/songs.json` as an array of objects matching this s
 
 ## 5. Multi-Agent Pipeline Rules (`pipeline/`)
 
-- **LLM SDK**: Always use `google-genai` (`from google import genai`) and `client.interactions.create(...)` with `model="gemini-4-hydrogen"` and structured JSON `response_format`. Never use deprecated `google-generativeai` or `gemini-1.5`/`2.0`/`2.5` models.
+- **Chat-First Interactive Mode (Recommended)**:
+  - The AI agent in chat can act directly as **ProducerAgent + LyricistAgent** (discussing song concept, Suno Styles tags aligned with `voice_assets/voice_profile.json`, and structured lyrics with `[Verse]`/`[Chorus]`/`[Bridge]` tags), then write `workspace_runs/<slug>/manifest.json`.
+  - Downstream execution supports skipping Gemini API and/or Suno API:
+    ```bash
+    # Use chat-approved manifest + downloaded Suno MP3 (Demucs -> Seed-VC -> FFmpeg -> Publish)
+    .venv/bin/python -m pipeline.orchestrator --from-manifest workspace_runs/<slug>/manifest.json --from-audio workspace_runs/<slug>/raw_suno.mp3
+    ```
+- **LLM SDK (Automated Mode)**: Always use `google-genai` (`from google import genai`) and `client.interactions.create(...)` with `model="gemini-4-hydrogen"` and structured JSON `response_format`. Never use deprecated `google-generativeai` or `gemini-1.5`/`2.0`/`2.5` models.
 - **Suno Integration**: Use `POST /api/custom_generate` with `wait_audio=False` and poll `GET /api/get?ids=...` until `status == "complete"`. Always check `GET /api/get_limit` first.
-- **Voice Conversion**: Separate vocals first with `Demucs` (`htdemucs`), convert with `Seed-VC` using `voice_assets/voice_profile.json`, and normalize final mix to `-14 LUFS` with `FFmpeg`.
+- **Voice Conversion**: Separate vocals first with `Demucs` (`htdemucs`), convert with `Seed-VC` using `voice_assets/voice_profile.json`, and normalize final mix to `-14 LUFS` with `FFmpeg` (falls back to `imageio-ffmpeg` when system `ffmpeg` is absent).
 
 ---
 

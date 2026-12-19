@@ -2,10 +2,26 @@
 from __future__ import annotations
 
 import os
+import shutil
 import subprocess
 from pathlib import Path
 
 from pipeline.schemas import VoiceProfile
+
+
+def resolve_ffmpeg() -> str:
+    """Returns system ffmpeg if available, else imageio-ffmpeg bundled binary."""
+    exe = shutil.which("ffmpeg")
+    if exe:
+        return exe
+    try:
+        import imageio_ffmpeg
+
+        return imageio_ffmpeg.get_ffmpeg_exe()
+    except ImportError as exc:
+        raise FileNotFoundError(
+            "FFmpeg not found. Install FFmpeg or run: pip install imageio-ffmpeg"
+        ) from exc
 
 
 def separate_vocals_demucs(input_audio: Path, output_dir: Path) -> tuple[Path, Path]:
@@ -88,7 +104,7 @@ def mix_and_normalize_ffmpeg(
     """Mixes converted vocals with backing track and normalizes to -14 LUFS."""
     final_mp3.parent.mkdir(parents=True, exist_ok=True)
     cmd = [
-        "ffmpeg",
+        resolve_ffmpeg(),
         "-y",
         "-i",
         str(instrumental_wav),
