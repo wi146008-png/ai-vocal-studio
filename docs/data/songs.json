@@ -3,8 +3,8 @@
     "id": "track-005",
     "slug": "stay-until-sunset",
     "title": "Stay Until Sunset",
-    "subtitle": "Chill Pop · AI Vocal (Seed-VC Zero-Shot)",
-    "genre": "Chill Pop",
+    "subtitle": "Dream Pop · AI Vocal (Seed-VC Zero-Shot)",
+    "genre": "Dream Pop",
     "mood": "Dreamy",
     "bpm": 92,
     "duration": "05:06",
@@ -12,14 +12,14 @@
     "audio_url": "assets/audio/stay-until-sunset.mp3",
     "cover_url": "assets/covers/stay-until-sunset.png",
     "voice_model": "Seed-VC (10s Zero-Shot)",
-    "suno_tags": "sunset chill pop, warm vocal, atmospheric, uploaded suno track",
-    "story": "經 Demucs 分離純人聲與伴奏，透過 Seed-VC 零樣本套用個人乾聲（12s），再由 FFmpeg 混音標準化至 -14 LUFS 發布。",
-    "lyrics": "（由既有 Suno 作品匯入並以個人歌聲 Seed-VC 重新演繹）"
+    "suno_tags": "dream pop, shoegaze guitar, atmospheric synth, ocean waves, intimate vocal",
+    "story": "黃昏海風與夢幻電吉他交織的 Dream Pop 作品，經 Demucs 分離人聲、Seed-VC 零樣本套用個人乾聲並以 FFmpeg 標準化至 -14 LUFS。",
+    "lyrics": "[Intro]\n(Atmospheric electric guitar, slow tremolo, distant ambient synth)\n\nOh, oh, oh\nDon’t let the daylight fade\nOh, oh, oh\nLet’s stay another day\n\n[Verse 1]\n(Close-mic whisper vocals, intimate, laid-back rhythm)\n\nShadows dancing on the floor\nGolden light beneath the door\nLost our keys, we missed our flight\nJust the waves against the night\n\nBarefoot drifting, side by side\nNothing left for us to hide\nAll the things we left behind\nDisappear into the night\n\n[Pre-Chorus]\n(Building tension, bassline slowly enters)\n\nAnd I know the morning’s coming\nAnd the world will call our names\nBut right now, we’re just two shadows\nTrying not to fade away\n\n[Chorus]\n(Full band kicks in, soaring dream pop vocals, rich reverb)\n\nStay until the daylight bleeds\nLet the silence take the lead\nWe don’t need a forever\nJust this night beneath the weather\n\nStay until the stars align\nLeave the world and time behind\nIf tomorrow takes us away\nWe’ll still have yesterday\n\nStay until sunset\n\n[Interlude]\n(Instrumental dream pop guitar riff, floating atmosphere)\n\n[Verse 2]\n(Return to intimate vocals)\n\nEmpty glasses, ocean breeze\nYour laughter drifting through the trees\nEvery second feels so right\nLike we’re somewhere outside time\n\nFading pictures, blurred goodbyes\nGolden echoes in your eyes\nEven if this moment ends\nI’d live it all again\n\n[Pre-Chorus]\n(Slightly heavier drum groove)\n\nAnd I know the road is waiting\nAnd the lights will fade away\nBut tonight, we’re still together\nSo let’s make the moment stay\n\n[Chorus]\n(Maximum emotional energy, soaring guitars)\n\nStay until the daylight bleeds\nLet the silence take the lead\nWe don’t need a forever\nJust this night beneath the weather\n\nStay until the stars align\nLeave the world and time behind\nIf tomorrow takes us away\nWe’ll still have yesterday\n\nStay until sunset\n\n[Bridge]\n(Music strips down to heavy pulsating bass, tense and dark)\n\nWe’re just quiet ruins in a hotel room\nSpinning records underneath the moon\nEvery heartbeat feels like glass\nKnowing this was never meant to last\n\nIf the morning cuts too deep\nLet the night keep what we keep\nNo apologies, no regret\nJust a night we won’t forget\n\n(Drums building up)\n\nLet it break, let it fall\nWe were never here at all\n\n[Guitar Solo]\n(Shoegaze guitar distortion, emotional and weeping melody)\n\n[Final Chorus]\n(Explosive full band, maximum passion, layered harmonies)\n\nStay until the daylight bleeds\nLet the silence take the lead\nWe don’t need a forever\nJust this night beneath the weather\n\nStay until the stars align\nLeave the world and time behind\nEven when we’re far away\nWe’ll still have yesterday\n\nStay until sunset\n\n[Outro]\n(Music gradually fades into gentle ambient guitar and ocean waves)\n\nOh, oh, oh\nDon’t let the daylight fade\nOh, oh, oh\nLet’s stay until sunset\n\nStay…\nUntil sunset.\n\n[End]"
   },
   {
     "id": "track-004",
     "slug": "faded-memory-2",
-    "title": "Faded Memory 2",
+    "title": "Faded Memory",
     "subtitle": "Pop Ballad · AI Vocal (Seed-VC Zero-Shot)",
     "genre": "Pop Ballad",
     "mood": "Nostalgic",
@@ -29,14 +29,14 @@
     "audio_url": "assets/audio/faded-memory-2.mp3",
     "cover_url": "assets/covers/faded-memory-2.png",
     "voice_model": "Seed-VC (10s Zero-Shot)",
-    "suno_tags": "nostalgic ballad, warm vocal, emotional, uploaded suno track",
-    "story": "經 Demucs 分離純人聲與伴奏，透過 Seed-VC 零樣本套用個人乾聲（12s），再由 FFmpeg 混音標準化至 -14 LUFS 發布。",
-    "lyrics": "（由既有 Suno 作品匯入並以個人歌聲 Seed-VC 重新演繹）"
+    "suno_tags": "nostalgic pop ballad, soft piano, warm emotional vocal",
+    "story": "凝望壁爐架上褪色照片的懷舊抒情曲，經 Demucs 分離人聲、Seed-VC 零樣本套用個人乾聲並以 FFmpeg 標準化至 -14 LUFS。",
+    "lyrics": "[Verse]\nPicture on the mantel\nFading in the sun\nMemories unravel\nFrom when we were one\n\n[Verse 2]\nColors blur together\nLost in time's embrace\nHolding on forever\nTo your smiling face\n\n[Chorus]\nFaded memory\nDancing in my mind\nLove that used to be\nI still rewind\n\n[Verse 3]\nDust upon the picture\nYears have slipped away\nStill I see the fixture\nOf a brighter day\n\n[Verse 4]\nMusic softly playing\nWhispering your name\nMoments we were swaying\nHearts that felt the same\n\n[Chorus]\nFaded memory\nDancing in my mind\nLove that used to be\nI still rewind"
   },
   {
     "id": "track-003",
     "slug": "little-pinecone-song-2",
-    "title": "小松果之歌 2",
+    "title": "小松果，我們陪妳一起看世界",
     "subtitle": "Acoustic Pop · AI Vocal (Seed-VC Zero-Shot)",
     "genre": "Acoustic Pop",
     "mood": "Warm",
@@ -46,8 +46,8 @@
     "audio_url": "assets/audio/little-pinecone-song-2.mp3",
     "cover_url": "assets/covers/little-pinecone-song-2.png",
     "voice_model": "Seed-VC (10s Zero-Shot)",
-    "suno_tags": "acoustic pop, warm vocal, cheerful, uploaded suno track",
-    "story": "經 Demucs 分離純人聲與伴奏，透過 Seed-VC 零樣本套用個人乾聲（12s），再由 FFmpeg 混音標準化至 -14 LUFS 發布。",
-    "lyrics": "（由既有 Suno 作品匯入並以個人歌聲 Seed-VC 重新演繹）"
+    "suno_tags": "warm acoustic pop, heartfelt mandarin vocal, gentle sunrise melody",
+    "story": "寫給小松果的溫柔陪伴之歌，經 Demucs 分離人聲、Seed-VC 零樣本套用個人乾聲並以 FFmpeg 標準化至 -14 LUFS。",
+    "lyrics": "[Verse]\n看著星光灑滿整片天空\n小松果 妳是我最深的感動\n每一步都牽著妳的手\n這世界有太多美好等著我們去探索\n\n[Verse 2]\n妳的笑聲是世上最美的旋律\n我們一起奔向那未知的奇蹟\n在每一片晨曦的微光中\n我們的旅程將充滿無限可能\n\n[Chorus]\n小松果 我陪妳去看世界\n一起探索每一個新冒險\n牽著你的手，走過山與海\n無論多遠 我都會護妳到未來\n\n[Bridge]\n當妳遇到風雨的時候\n記得 我會陪在左右\n小松果 我們一起走\n這世界有無盡的美夢等著我們\n\n[Chorus]\n小松果 我陪妳去看世界\n一起探索每一個新冒險\n牽著你的手 走過山與海\n無論多遠 我都會護妳到未來\n\n[Outro]\n我們的故事才剛剛開始\n在每個晨曦中迎接新的驚喜\n小松果 我陪妳到未來\n無論多遠 我始終在你身邊"
   }
 ]
