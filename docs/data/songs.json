@@ -1,5 +1,22 @@
 [
   {
+    "id": "track-004",
+    "slug": "faded-memory-2",
+    "title": "Faded Memory 2",
+    "subtitle": "Pop Ballad · AI Vocal (Seed-VC Zero-Shot)",
+    "genre": "Pop Ballad",
+    "mood": "Nostalgic",
+    "bpm": 88,
+    "duration": "02:41",
+    "created_at": "2026-12-19",
+    "audio_url": "assets/audio/faded-memory-2.mp3",
+    "cover_url": "assets/covers/faded-memory-2.png",
+    "voice_model": "Seed-VC (10s Zero-Shot)",
+    "suno_tags": "nostalgic ballad, warm vocal, emotional, uploaded suno track",
+    "story": "經 Demucs 分離純人聲與伴奏，透過 Seed-VC 零樣本套用個人乾聲（12s），再由 FFmpeg 混音標準化至 -14 LUFS 發布。",
+    "lyrics": "（由既有 Suno 作品匯入並以個人歌聲 Seed-VC 重新演繹）"
+  },
+  {
     "id": "track-003",
     "slug": "little-pinecone-song-2",
     "title": "小松果之歌 2",
