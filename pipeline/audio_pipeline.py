@@ -25,9 +25,12 @@ def resolve_ffmpeg() -> str:
 
 
 def separate_vocals_demucs(input_audio: Path, output_dir: Path) -> tuple[Path, Path]:
-    """Separates vocals and instrumental backing using Demucs (htdemucs)."""
+    """Separates vocals and instrumental backing using Demucs (defaults to htdemucs_ft HQ)."""
     output_dir.mkdir(parents=True, exist_ok=True)
     device = os.getenv("DEMUCS_DEVICE", "cpu")
+    model_name = os.getenv("DEMUCS_MODEL", "htdemucs_ft")
+    shifts = os.getenv("DEMUCS_SHIFTS", "2")
+    overlap = os.getenv("DEMUCS_OVERLAP", "0.5")
     cmd = [
         os.getenv("PYTHON_BIN", "python3"),
         "-m",
@@ -35,7 +38,11 @@ def separate_vocals_demucs(input_audio: Path, output_dir: Path) -> tuple[Path, P
         "-d",
         device,
         "-n",
-        "htdemucs",
+        model_name,
+        "--shifts",
+        shifts,
+        "--overlap",
+        overlap,
         "--two-stems=vocals",
         "-o",
         str(output_dir),
@@ -43,7 +50,7 @@ def separate_vocals_demucs(input_audio: Path, output_dir: Path) -> tuple[Path, P
     ]
     subprocess.run(cmd, check=True)
 
-    stem_dir = output_dir / "htdemucs" / input_audio.stem
+    stem_dir = output_dir / model_name / input_audio.stem
     vocals = stem_dir / "vocals.wav"
     no_vocals = stem_dir / "no_vocals.wav"
     if not vocals.exists() or not no_vocals.exists():
@@ -115,7 +122,7 @@ def mix_and_normalize_ffmpeg(
         "-i",
         str(converted_vocals_wav),
         "-filter_complex",
-        "[0:a][1:a]amix=inputs=2:duration=longest:weights=1 1.15,loudnorm=I=-14:TP=-1.5:LRA=11",
+        "[1:a]highpass=f=80[voc];[0:a][voc]amix=inputs=2:duration=longest:weights=1 1.15,loudnorm=I=-14:TP=-1.5:LRA=11",
         "-codec:a",
         "libmp3lame",
         "-b:a",
