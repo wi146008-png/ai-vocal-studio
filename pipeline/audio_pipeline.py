@@ -27,10 +27,13 @@ def resolve_ffmpeg() -> str:
 def separate_vocals_demucs(input_audio: Path, output_dir: Path) -> tuple[Path, Path]:
     """Separates vocals and instrumental backing using Demucs (htdemucs)."""
     output_dir.mkdir(parents=True, exist_ok=True)
+    device = os.getenv("DEMUCS_DEVICE", "cpu")
     cmd = [
-        "python3",
+        os.getenv("PYTHON_BIN", "python3"),
         "-m",
         "demucs",
+        "-d",
+        device,
         "-n",
         "htdemucs",
         "--two-stems=vocals",
@@ -66,11 +69,12 @@ def convert_voice_seed_vc(
     if not ref_audio.exists():
         raise FileNotFoundError(f"Reference vocal sample not found: {ref_audio}")
 
+    wrapper_script = Path(__file__).resolve().parent.parent / "scripts" / "run_seed_vc.py"
     output_dir.mkdir(parents=True, exist_ok=True)
     params = voice_profile.seed_vc_params
     cmd = [
-        "python3",
-        str(inference_script),
+        os.getenv("PYTHON_BIN", "python3"),
+        str(wrapper_script),
         "--source",
         str(vocals_wav.resolve()),
         "--target",
@@ -86,9 +90,9 @@ def convert_voice_seed_vc(
         "--f0-condition",
         str(params.get("f0_condition", True)),
         "--auto-f0-adjust",
-        str(params.get("auto_f0_adjust", True)),
+        str(params.get("auto_f0_adjust", False)),
     ]
-    subprocess.run(cmd, cwd=str(seed_vc_dir), check=True)
+    subprocess.run(cmd, check=True)
 
     converted_files = sorted(output_dir.glob("*.wav"), key=lambda p: p.stat().st_mtime, reverse=True)
     if not converted_files:
