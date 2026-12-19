@@ -58,7 +58,7 @@ function createPlayerBar() {
   bar.innerHTML = `
     <div class="container player-inner">
       <div class="player-now">
-        <img id="player-cover" class="player-thumb" src="assets/covers/neon-rain-taipei.svg" alt="Cover" />
+        <img id="player-cover" class="player-thumb" src="assets/covers/stay-until-sunset.png" alt="Cover" />
         <div class="player-text">
           <div id="player-title" class="player-title">選擇一首歌曲開始播放</div>
           <div id="player-artist" class="player-artist">AI Vocal Studio</div>
