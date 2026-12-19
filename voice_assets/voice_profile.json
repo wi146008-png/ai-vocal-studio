@@ -4,9 +4,9 @@
   "vocal_range": "baritone (A2 - F4)",
   "timbre_notes": "warm, slightly breathy, intimate Mandarin/English indie-pop tone",
   "preferred_suno_vocal_tags": "warm male baritone vocal, clean vocal, expressive",
-  "reference_audio_path": "voice_assets/my_voice_10s.wav",
+  "reference_audio_path": "voice_assets/my_voice_12s_fast.wav",
   "seed_vc_params": {
-    "diffusion_steps": 35,
+    "diffusion_steps": 15,
     "length_adjust": 1.0,
     "inference_cfg_rate": 0.7,
     "f0_condition": true,
